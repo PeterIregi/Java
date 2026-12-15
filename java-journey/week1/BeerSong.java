@@ -11,12 +11,13 @@ public class BeerSong {
             }
             System.out.println(beerNum + " "+word+" of beer on the wall");
             System.out.println(beerNum+ " "+ word+ " of beer");
-            System.out.println("Take one down.");
+            System.out.println("Take three down.");
             System.out.println("Pass it around.");
-            beerNum = beerNum -1;
+            beerNum = beerNum -3;
 
-            if (beerNum == 0){
+            if (beerNum == 0 || beerNum < 0){
                 System.out.println("No more bottles of beer on the wall");
+                return;
 
             }
         }
