@@ -6,6 +6,8 @@ public class Shuffle {
                 System.out.print("a");
                 
             }
+            x =x-1;
+            System.out.print("-");
             if (x == 2){
                 System.out.print("b c");
             }
@@ -13,8 +15,7 @@ public class Shuffle {
                 System.out.print("d");
                 x= x -1;
             }
-            x =x-1;
-            System.out.print("-");
+            
         }
     }
 }
